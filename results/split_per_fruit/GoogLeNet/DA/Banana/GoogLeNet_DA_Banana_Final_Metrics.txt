@@ -1,0 +1,33 @@
+GoogLeNet - Banana
+WITH DATA AUGMENTATION
+======================================================================
+
+Technology: GoogLeNet
+Mode: DA
+Input Size: 128x128
+Batch Size: 64
+Data Augmentation: TRUE
+Configured Epochs: 30
+Completed Epochs: 30
+EarlyStopping: OFF
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+
+Validation Accuracy: 94.5739%
+Validation Loss: 0.104380
+
+Test Accuracy: 94.5888%
+Test Loss: 0.104913
+Precision: 95.0356%
+Recall: 94.5888%
+F1 Score: 94.5169%
+
+Best Training Accuracy: 94.9081%
+Best Validation Accuracy: 94.5739%
+Best Training Loss: 0.095974
+Best Validation Loss: 0.100255
+Best Validation Epoch: 13
+Training Time: 159.46 minutes

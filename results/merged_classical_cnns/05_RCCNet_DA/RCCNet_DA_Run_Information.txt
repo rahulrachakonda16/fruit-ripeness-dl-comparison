@@ -1,0 +1,48 @@
+
+PHASE 3 RUN INFORMATION
+=======================
+
+Technology: RCCNet
+Mode: DA
+Dataset: C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Number of Classes: 15
+Image Size: 32 x 32
+Batch Size: 64
+Epochs Configured: 30
+Epochs Completed: 30
+
+Random State: 42
+
+Optimizer: Adam
+Initial Learning Rate: 0.001
+
+Validation:
+10% of original training set
+
+EarlyStopping:
+monitor = val_loss
+patience = 7
+restore_best_weights = True
+
+ReduceLROnPlateau:
+monitor = val_loss
+factor = 0.2
+patience = 3
+min_lr = 1e-6
+
+Data Augmentation:
+Horizontal Flip
+Random Rotation
+Random Zoom
+Random Translation
+Random Contrast
+
+Best Model:
+C:\Users\E028.6\Downloads\Phase-3-Results\05_RCCNet_DA\RCCNet_DA_Best.keras
+
+Final Model:
+C:\Users\E028.6\Downloads\Phase-3-Results\05_RCCNet_DA\RCCNet_DA_Final.keras
+
+Results Folder:
+C:\Users\E028.6\Downloads\Phase-3-Results\05_RCCNet_DA

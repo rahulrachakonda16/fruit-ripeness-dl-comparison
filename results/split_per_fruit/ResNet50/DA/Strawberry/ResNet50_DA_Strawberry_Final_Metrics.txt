@@ -1,0 +1,45 @@
+ResNet50 - Strawberry
+WITH DATA AUGMENTATION
+============================================================
+
+Fruit: Strawberry
+Technology: ResNet50
+Mode: DA
+Image Size: 224x224
+Batch Size: 32
+Maximum Total Epochs: 30
+Stage 1 Maximum: 10
+Stage 2 Maximum: 20
+Early Stopping: ON
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 0.917118
+Validation Accuracy: 66.6667%
+
+Test Loss: 1.016184
+Test Accuracy: 65.0000%
+Precision: 48.3333%
+Recall: 65.0000%
+F1 Score: 53.8889%
+Confusion Matrix Accuracy: 65.0000%
+
+Best Training Accuracy: 86.1111%
+Best Validation Accuracy: 66.6667%
+Best Training Loss: 0.351310
+Best Validation Loss: 0.677685
+Best Validation Epoch: 2
+Completed Epochs: 14
+Stage 1 Time: 0.60 minutes
+Stage 2 Time: 0.66 minutes
+Total Training Time: 1.26 minutes
+
+Data Augmentation:
+Horizontal Flip
+Random Rotation 0.08
+Random Zoom 0.10
+Random Translation 0.05
+Random Contrast 0.10

@@ -1,0 +1,16 @@
+Class_ID,Class_Name,Train,Validation,Test,Total
+0,Banana Ripe,5100,567,1416,7083
+1,Banana Unripe,10955,1217,2001,14173
+2,Banana Rotten,8244,916,2289,11449
+3,Orange Ripe,1086,121,281,1488
+4,Orange Unripe,949,105,331,1385
+5,Orange Rotten,1229,137,325,1691
+6,Green Apple Ripe,73,8,32,113
+7,Green Apple Unripe,72,8,20,100
+8,Green Apple Rotten,72,8,20,100
+9,Red Apple Ripe,72,8,20,100
+10,Red Apple Unripe,72,8,20,100
+11,Red Apple Rotten,72,8,20,100
+12,Strawberry Ripe,72,8,20,100
+13,Strawberry Unripe,72,8,20,100
+14,Strawberry Rotten,72,8,20,100

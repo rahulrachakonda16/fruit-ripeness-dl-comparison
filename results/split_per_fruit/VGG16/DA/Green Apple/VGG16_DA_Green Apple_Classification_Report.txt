@@ -1,0 +1,12 @@
+VGG16 - Green Apple
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9130    0.9130    0.9130        23
+      Unripe     1.0000    1.0000    1.0000        20
+      Rotten     0.9000    0.9000    0.9000        20
+
+    accuracy                         0.9365        63
+   macro avg     0.9377    0.9377    0.9377        63
+weighted avg     0.9365    0.9365    0.9365        63

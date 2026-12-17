@@ -1,0 +1,9 @@
+Metric,Value
+Total Images,38182
+Original Training Images,31347
+Original Testing Images,6835
+Training Images Used,28212
+Validation Images,3135
+Training Percentage,82.10%
+Testing Percentage,17.90%
+Validation From Training,10.00%

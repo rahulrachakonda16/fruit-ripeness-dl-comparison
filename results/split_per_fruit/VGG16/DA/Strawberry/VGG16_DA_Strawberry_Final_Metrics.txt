@@ -1,0 +1,36 @@
+VGG16 - Strawberry
+WITH DATA AUGMENTATION
+======================================================================
+
+Fruit: Strawberry
+Technology: VGG16
+Mode: DA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: TRUE
+EarlyStopping: OFF
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 0.010849
+Validation Accuracy: 100.0000%
+
+Test Loss: 0.429204
+Test Accuracy: 93.3333%
+Precision: 94.0649%
+Recall: 93.3333%
+F1 Score: 93.1577%
+
+Best Training Accuracy: 100.0000%
+Best Validation Accuracy: 100.0000%
+Best Training Loss: 0.023666
+Best Validation Loss: 0.002481
+Best Validation Epoch: 4
+Training Time: 1.12 minutes

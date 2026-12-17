@@ -1,0 +1,102 @@
+
+PHASE 3 - VGG16 DA
+==================
+
+Technology: VGG16
+Mode: Data Augmentation
+All Fruits Together: YES
+Number of Classes: 15
+
+Dataset:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Training Images:
+31347
+
+Testing Images:
+6835
+
+Total Images:
+38182
+
+Training Split:
+82.10%
+
+Testing Split:
+17.90%
+
+Validation:
+NOT CREATED
+
+Input Size:
+128x128
+
+Batch Size:
+64
+
+Pretrained ImageNet:
+YES
+
+VGG16 Backbone:
+FROZEN
+
+Classifier Head:
+TRAINED
+
+Data Augmentation:
+TRUE
+
+Augmentation:
+Horizontal Flip
+Random Rotation: 0.08
+Random Zoom: 0.10
+Random Translation: 0.05
+Random Contrast: 0.10
+
+Configured Epochs:
+30
+
+Completed Epochs:
+30
+
+Test Loss:
+0.369598
+
+Test Accuracy:
+83.1017%
+
+Weighted Precision:
+87.6309%
+
+Weighted Recall:
+83.1017%
+
+Weighted F1:
+82.1822%
+
+Macro Precision:
+83.5567%
+
+Macro Recall:
+88.6903%
+
+Macro F1:
+84.0457%
+
+Best Training Accuracy:
+96.3410%
+
+Best Training Loss:
+0.069651
+
+Best Training Accuracy Epoch:
+30
+
+Training Duration:
+8427.68 seconds
+
+Testing Duration:
+62.09 seconds
+
+Prediction Duration:
+64.55 seconds

@@ -1,0 +1,25 @@
+Fruit: Banana
+Technology: GoogLeNet
+Mode: DA
+Data Augmentation: TRUE
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Fruit Folder: C:\Users\E028.6\Downloads\Fruit\Banana
+Dataset Layout: CLASS_ONLY
+Input Size: 128x128
+Batch Size: 64
+Configured Epochs: 30
+EarlyStopping: OFF
+Completed Epochs: 30
+
+Augmentation:
+Horizontal Flip
+Random Rotation: 0.08
+Random Zoom: 0.10
+Random Translation: 0.05
+Random Contrast: 0.10
+
+Dataset Counts:
+Training: 23547
+Validation: 2617
+Testing: 6542
+Total: 32706

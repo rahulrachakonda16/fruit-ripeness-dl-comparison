@@ -1,0 +1,12 @@
+AlexNet - Orange
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9394    0.9362    0.9378       298
+      Unripe     1.0000    0.9892    0.9946       277
+      Rotten     0.9386    0.9497    0.9441       338
+
+    accuracy                         0.9573       913
+   macro avg     0.9593    0.9584    0.9588       913
+weighted avg     0.9575    0.9573    0.9574       913

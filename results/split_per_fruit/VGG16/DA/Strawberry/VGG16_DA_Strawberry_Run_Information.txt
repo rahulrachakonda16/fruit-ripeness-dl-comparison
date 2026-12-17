@@ -1,0 +1,29 @@
+Fruit: Strawberry
+Technology: VGG16
+Mode: DA
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Dataset Fruit Folder: C:\Users\E028.6\Downloads\Fruit\Strawberry
+Dataset Layout: CLASS_ONLY
+
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: TRUE
+EarlyStopping: OFF
+Batch Size: 64
+Configured Epochs: 30
+Completed Epochs: 30
+
+Data Augmentation Settings:
+Horizontal Flip
+Random Rotation: 0.08
+Random Zoom: 0.10
+Random Translation: 0.05
+Random Contrast: 0.10
+
+Dataset Counts:
+Training: 216
+Validation: 24
+Testing: 60
+Total: 300

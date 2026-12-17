@@ -1,0 +1,12 @@
+ResNet50 - Strawberry
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9500    0.9500    0.9500        20
+      Unripe     0.5000    1.0000    0.6667        20
+      Rotten     0.0000    0.0000    0.0000        20
+
+    accuracy                         0.6500        60
+   macro avg     0.4833    0.6500    0.5389        60
+weighted avg     0.4833    0.6500    0.5389        60

@@ -1,0 +1,12 @@
+VGG16 - Orange
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9675    1.0000    0.9835       298
+      Unripe     1.0000    0.9892    0.9946       277
+      Rotten     1.0000    0.9793    0.9895       338
+
+    accuracy                         0.9890       913
+   macro avg     0.9892    0.9895    0.9892       913
+weighted avg     0.9894    0.9890    0.9891       913

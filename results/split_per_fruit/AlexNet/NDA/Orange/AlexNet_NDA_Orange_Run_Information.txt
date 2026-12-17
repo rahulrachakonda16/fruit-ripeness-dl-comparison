@@ -1,0 +1,16 @@
+Fruit: Orange
+Technology: AlexNet
+Mode: NDA
+Data Augmentation: FALSE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Orange
+Detected Layout: CLASS_ONLY
+
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Completed Epochs: 30

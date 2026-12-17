@@ -1,0 +1,21 @@
+                    precision    recall  f1-score   support
+
+       Banana Ripe     0.9915    0.9047    0.9461      1416
+     Banana Unripe     0.9746    0.3458    0.5105      2001
+     Banana Rotten     0.6127    0.9926    0.7577      2289
+       Orange Ripe     0.9588    0.9929    0.9755       281
+     Orange Unripe     0.9377    0.8187    0.8742       331
+     Orange Rotten     0.9786    0.9846    0.9816       325
+  Green Apple Ripe     0.8438    0.8438    0.8438        32
+Green Apple Unripe     0.2444    0.5500    0.3385        20
+Green Apple Rotten     0.7273    0.4000    0.5161        20
+    Red Apple Ripe     0.8889    0.8000    0.8421        20
+  Red Apple Unripe     0.5172    0.7500    0.6122        20
+  Red Apple Rotten     0.6500    0.6500    0.6500        20
+   Strawberry Ripe     1.0000    1.0000    1.0000        20
+ Strawberry Unripe     0.5600    0.7000    0.6222        20
+ Strawberry Rotten     0.7778    0.7000    0.7368        20
+
+          accuracy                         0.7685      6835
+         macro avg     0.7776    0.7622    0.7472      6835
+      weighted avg     0.8470    0.7685    0.7478      6835

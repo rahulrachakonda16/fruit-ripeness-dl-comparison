@@ -1,0 +1,18 @@
+Fruit: Strawberry
+Technology: GoogLeNet
+Mode: NDA
+Data Augmentation: FALSE
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Fruit Folder: C:\Users\E028.6\Downloads\Fruit\Strawberry
+Dataset Layout: CLASS_ONLY
+Input Size: 128x128
+Batch Size: 64
+Configured Epochs: 30
+EarlyStopping: OFF
+Completed Epochs: 30
+
+Dataset Counts:
+Training: 216
+Validation: 24
+Testing: 60
+Total: 300

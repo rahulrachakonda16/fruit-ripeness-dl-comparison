@@ -1,0 +1,41 @@
+AlexNet - Banana
+WITH DATA AUGMENTATION
+============================================================
+
+Fruit: Banana
+Technology: AlexNet
+Mode: DA
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+
+Validation Loss: 0.106541
+Validation Accuracy: 94.4211%
+
+Test Loss: 0.103428
+Test Accuracy: 94.6652%
+Precision: 95.0639%
+Recall: 94.6652%
+F1 Score: 94.6136%
+Confusion Matrix Accuracy: 94.6652%
+
+Best Training Accuracy: 94.7169%
+Best Validation Accuracy: 94.4211%
+Best Training Loss: 0.101723
+Best Validation Loss: 0.106541
+Best Validation Epoch: 25
+Completed Epochs: 30
+Training Time: 63.46 minutes
+
+Data Augmentation: TRUE
+Horizontal Flip
+Random Rotation 0.08
+Random Zoom 0.10
+Random Translation 0.05
+Random Contrast 0.10

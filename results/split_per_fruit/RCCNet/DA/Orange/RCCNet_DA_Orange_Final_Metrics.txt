@@ -1,0 +1,32 @@
+RCCNet - Orange
+DATA AUGMENTATION EXPERIMENT
+============================================================
+
+Fruit: Orange
+Technology: RCCNet
+Mode: DA
+
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+
+Test Loss: 0.044006
+Test Accuracy: 99.0132%
+Precision: 99.0263%
+Recall: 99.0132%
+F1 Score: 99.0136%
+Confusion Matrix Accuracy: 99.0132%
+
+Best Training Accuracy: 99.1461%
+Best Validation Accuracy: 98.3607%
+Best Training Loss: 0.029964
+Best Validation Loss: 0.040844
+Best Validation Epoch: 21
+
+Augmentation:
+Horizontal Flip
+Random Rotation
+Random Zoom
+Random Translation
+Random Contrast

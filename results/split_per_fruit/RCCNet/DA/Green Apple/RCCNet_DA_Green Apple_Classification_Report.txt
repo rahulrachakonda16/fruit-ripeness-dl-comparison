@@ -1,0 +1,12 @@
+RCCNet - Green Apple
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.3710    1.0000    0.5412        23
+      Unripe     0.0000    0.0000    0.0000        20
+      Rotten     0.0000    0.0000    0.0000        20
+
+    accuracy                         0.3651        63
+   macro avg     0.1237    0.3333    0.1804        63
+weighted avg     0.1354    0.3651    0.1976        63

@@ -1,0 +1,19 @@
+PHASE 3 - RESNET50 NDA
+MERGED FRUIT DATASET
+================================================================================
+
+Dataset Root:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Classes: 15
+Original Train Images: 31347
+Final Train Images: 28212
+Validation Images: 3135
+Test Images: 6835
+Total Images: 38182
+
+Train Split: 73.89%
+Validation Split: 8.21%
+Test Split: 17.90%
+
+Data Augmentation: FALSE

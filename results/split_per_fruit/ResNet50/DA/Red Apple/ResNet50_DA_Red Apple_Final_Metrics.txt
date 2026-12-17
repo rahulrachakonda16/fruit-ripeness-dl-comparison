@@ -1,0 +1,45 @@
+ResNet50 - Red Apple
+WITH DATA AUGMENTATION
+============================================================
+
+Fruit: Red Apple
+Technology: ResNet50
+Mode: DA
+Image Size: 224x224
+Batch Size: 32
+Maximum Total Epochs: 30
+Stage 1 Maximum: 10
+Stage 2 Maximum: 20
+Early Stopping: ON
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 1.014805
+Validation Accuracy: 58.3333%
+
+Test Loss: 0.872601
+Test Accuracy: 65.0000%
+Precision: 47.9853%
+Recall: 65.0000%
+F1 Score: 53.9893%
+Confusion Matrix Accuracy: 65.0000%
+
+Best Training Accuracy: 82.8704%
+Best Validation Accuracy: 58.3333%
+Best Training Loss: 0.375085
+Best Validation Loss: 0.782220
+Best Validation Epoch: 1
+Completed Epochs: 13
+Stage 1 Time: 0.52 minutes
+Stage 2 Time: 0.65 minutes
+Total Training Time: 1.17 minutes
+
+Data Augmentation:
+Horizontal Flip
+Random Rotation 0.08
+Random Zoom 0.10
+Random Translation 0.05
+Random Contrast 0.10

@@ -1,0 +1,96 @@
+VGG16 - WITHOUT DATA AUGMENTATION
+STANDARD FAST TRANSFER-LEARNING VERSION
+==========================================================================================
+
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Technology: VGG16
+Mode: NDA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: FALSE
+EarlyStopping: OFF
+Batch Size: 64
+Configured Epochs: 30
+
+----------------------------------------------------------------------
+Fruit: Banana
+Status: COMPLETED
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Test Accuracy: 94.7111%
+Test Loss: 0.115394
+Precision: 95.0904%
+Recall: 94.7111%
+F1 Score: 94.6477%
+Best Validation Accuracy: 94.6504%
+Best Validation Epoch: 9
+Completed Epochs: 30
+Training Time: 115.22 minutes
+
+----------------------------------------------------------------------
+Fruit: Orange
+Status: COMPLETED
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Test Accuracy: 99.7809%
+Test Loss: 0.009136
+Precision: 99.7824%
+Recall: 99.7809%
+F1 Score: 99.7811%
+Best Validation Accuracy: 99.7268%
+Best Validation Epoch: 15
+Completed Epochs: 30
+Training Time: 16.27 minutes
+
+----------------------------------------------------------------------
+Fruit: Green Apple
+Status: COMPLETED
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Test Accuracy: 85.7143%
+Test Loss: 1.176194
+Precision: 89.7321%
+Recall: 85.7143%
+F1 Score: 85.8497%
+Best Validation Accuracy: 96.0000%
+Best Validation Epoch: 2
+Completed Epochs: 30
+Training Time: 1.17 minutes
+
+----------------------------------------------------------------------
+Fruit: Red Apple
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 100.0000%
+Test Loss: 0.007397
+Precision: 100.0000%
+Recall: 100.0000%
+F1 Score: 100.0000%
+Best Validation Accuracy: 100.0000%
+Best Validation Epoch: 6
+Completed Epochs: 30
+Training Time: 1.12 minutes
+
+----------------------------------------------------------------------
+Fruit: Strawberry
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 93.3333%
+Test Loss: 0.297129
+Precision: 94.4444%
+Recall: 93.3333%
+F1 Score: 93.2660%
+Best Validation Accuracy: 100.0000%
+Best Validation Epoch: 3
+Completed Epochs: 30
+Training Time: 1.13 minutes
+

@@ -1,0 +1,36 @@
+====================================================
+PHASE 3 - EXPERIMENT 1
+ALEXNET + DATA AUGMENTATION
+====================================================
+
+Experiment Name : 01_AlexNet_DA
+Model           : AlexNet
+Data Augmentation : ENABLED
+Dataset Path    : C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Image Size      : (128, 128)
+Batch Size      : 32
+Maximum Epochs  : 30
+Validation Split: 10.00%
+Learning Rate   : 0.001
+Random Seed     : 42
+
+Total Images    : 38182
+Train Images    : 31347
+Test Images     : 6835
+Training Images Used : 28212
+Validation Images   : 3135
+
+Accuracy        : 0.658815
+Weighted Precision: 0.518772
+Weighted Recall : 0.658815
+Weighted F1     : 0.562107
+Macro Precision : 0.578584
+Macro Recall    : 0.655662
+Macro F1        : 0.607115
+
+Training Duration: 4603.99 seconds
+Testing Duration : 5.78 seconds
+Prediction Time  : 13.19 seconds
+Total Duration   : 1:17:09.400838
+Start Time       : 2026-08-30 18:01:40.601262
+End Time         : 2026-08-30 19:18:50.002100

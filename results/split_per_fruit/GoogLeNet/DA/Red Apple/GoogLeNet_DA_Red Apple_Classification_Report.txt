@@ -1,0 +1,12 @@
+GoogLeNet - Red Apple
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.0000    0.0000    0.0000        20
+      Unripe     1.0000    0.4000    0.5714        20
+      Rotten     0.3846    1.0000    0.5556        20
+
+    accuracy                         0.4667        60
+   macro avg     0.4615    0.4667    0.3757        60
+weighted avg     0.4615    0.4667    0.3757        60

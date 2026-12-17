@@ -1,0 +1,12 @@
+RCCNet - Red Apple
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.5556    1.0000    0.7143        20
+      Unripe     0.8333    1.0000    0.9091        20
+      Rotten     0.0000    0.0000    0.0000        20
+
+    accuracy                         0.6667        60
+   macro avg     0.4630    0.6667    0.5411        60
+weighted avg     0.4630    0.6667    0.5411        60

@@ -1,0 +1,9 @@
+Metric,Value
+Original Training Images,31347
+Training Images,28212
+Validation Images,3135
+Testing Images,6835
+Total Images,38182
+Validation Fraction From Training,0.1
+Original Dataset Training Split,0.8209889476716777
+Original Dataset Testing Split,0.17901105232832223

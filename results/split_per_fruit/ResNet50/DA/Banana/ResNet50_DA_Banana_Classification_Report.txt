@@ -1,0 +1,12 @@
+ResNet50 - Banana
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9581    0.9026    0.9295      1417
+      Unripe     0.9052    0.9630    0.9332      2835
+      Rotten     0.8987    0.8598    0.8788      2290
+
+    accuracy                         0.9138      6542
+   macro avg     0.9206    0.9085    0.9138      6542
+weighted avg     0.9144    0.9138    0.9134      6542

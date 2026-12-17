@@ -1,0 +1,35 @@
+AlexNet - Red Apple
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Red Apple
+Technology: AlexNet
+Mode: NDA
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Data Augmentation: FALSE
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 613.933838
+Validation Accuracy: 33.3333%
+
+Test Loss: 634.776001
+Test Accuracy: 33.3333%
+Precision: 11.1111%
+Recall: 33.3333%
+F1 Score: 16.6667%
+Confusion Matrix Accuracy: 33.3333%
+
+Best Training Accuracy: 84.7222%
+Best Validation Accuracy: 33.3333%
+Best Training Loss: 0.385758
+Best Validation Loss: 66.684898
+Best Validation Epoch: 1
+Completed Epochs: 7
+Training Time: 0.16 minutes

@@ -1,0 +1,179 @@
+================================================================================
+PHASE 3 - EXPERIMENT 2
+ALEXNET + NO DATA AUGMENTATION
+MERGED 15-CLASS FRUIT DATASET
+================================================================================
+Start Time       : 2026-08-30 19:53:23
+Dataset Path     : C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Result Path      : C:\Users\E028.6\Downloads\Phase-3\Results\02_AlexNet_NDA
+Model            : AlexNet
+Data Augmentation: DISABLED
+Number of Classes: 15
+
+================================================================================
+DATASET INFORMATION
+================================================================================
+Training Path : C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+Testing Path  : C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+Number of Classes : 15
+
+CLASS DISTRIBUTION
+--------------------------------------------------------------------------------
+Banana Ripe               Train:   5667 | Test:   1416 | Total:   7083
+Banana Unripe             Train:  12172 | Test:   2001 | Total:  14173
+Banana Rotten             Train:   9160 | Test:   2289 | Total:  11449
+Orange Ripe               Train:   1207 | Test:    281 | Total:   1488
+Orange Unripe             Train:   1054 | Test:    331 | Total:   1385
+Orange Rotten             Train:   1366 | Test:    325 | Total:   1691
+Green Apple Ripe          Train:     81 | Test:     32 | Total:    113
+Green Apple Unripe        Train:     80 | Test:     20 | Total:    100
+Green Apple Rotten        Train:     80 | Test:     20 | Total:    100
+Red Apple Ripe            Train:     80 | Test:     20 | Total:    100
+Red Apple Unripe          Train:     80 | Test:     20 | Total:    100
+Red Apple Rotten          Train:     80 | Test:     20 | Total:    100
+Strawberry Ripe           Train:     80 | Test:     20 | Total:    100
+Strawberry Unripe         Train:     80 | Test:     20 | Total:    100
+Strawberry Rotten         Train:     80 | Test:     20 | Total:    100
+--------------------------------------------------------------------------------
+TOTAL                     Train:  31347 | Test:   6835 | Total:  38182
+
+================================================================================
+TRAIN / TEST / VALIDATION CONFIGURATION
+================================================================================
+Total Images          : 38182
+Original Train Images : 31347
+Original Test Images  : 6835
+Training Split        : 82.10%
+Testing Split         : 17.90%
+Validation From Train : 10%
+
+================================================================================
+LOADING DATASET
+================================================================================
+Loading training dataset...
+Loading validation dataset...
+Loading testing dataset...
+
+================================================================================
+ACTUAL MODEL DATA SPLIT
+================================================================================
+Training Images   : 28212
+Validation Images : 3135
+Testing Images    : 6835
+Training Batches  : 882
+Validation Batches: 98
+Testing Batches   : 214
+
+================================================================================
+BUILDING ALEXNET
+================================================================================
+Model: "AlexNet_Phase3_NDA"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ rescaling (Rescaling)                │ (None, 128, 128, 3)         │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d (Conv2D)                      │ (None, 32, 32, 96)          │          34,944 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization                  │ (None, 32, 32, 96)          │             384 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d (MaxPooling2D)         │ (None, 15, 15, 96)          │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_1 (Conv2D)                    │ (None, 15, 15, 256)         │         614,656 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_1                │ (None, 15, 15, 256)         │           1,024 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d_1 (MaxPooling2D)       │ (None, 7, 7, 256)           │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_2 (Conv2D)                    │ (None, 7, 7, 384)           │         885,120 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_2                │ (None, 7, 7, 384)           │           1,536 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_3 (Conv2D)                    │ (None, 7, 7, 384)           │       1,327,488 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_3                │ (None, 7, 7, 384)           │           1,536 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ conv2d_4 (Conv2D)                    │ (None, 7, 7, 256)           │         884,992 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ batch_normalization_4                │ (None, 7, 7, 256)           │           1,024 │
+│ (BatchNormalization)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ max_pooling2d_2 (MaxPooling2D)       │ (None, 3, 3, 256)           │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ flatten (Flatten)                    │ (None, 2304)                │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense (Dense)                        │ (None, 4096)                │       9,441,280 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout (Dropout)                    │ (None, 4096)                │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_1 (Dense)                      │ (None, 4096)                │      16,781,312 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dropout_1 (Dropout)                  │ (None, 4096)                │               0 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ dense_2 (Dense)                      │ (None, 15)                  │          61,455 │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 30,036,751 (114.58 MB)
+ Trainable params: 30,033,999 (114.57 MB)
+ Non-trainable params: 2,752 (10.75 KB)
+
+
+================================================================================
+TRAINING STARTED
+================================================================================
+Maximum Epochs : 30
+Batch Size     : 32
+Learning Rate  : 0.001
+Data Augmentation : DISABLED
+EarlyStopping     : ENABLED
+ReduceLR          : ENABLED
+
+
+================================================================================
+FINAL TEST EVALUATION
+================================================================================
+
+Generating predictions...
+
+================================================================================
+FINAL RESULTS
+================================================================================
+Test Accuracy       : 66.16%
+Weighted Precision  : 52.37%
+Weighted Recall     : 66.16%
+Weighted F1         : 56.59%
+Macro Precision     : 59.37%
+Macro Recall        : 67.86%
+Macro F1            : 61.34%
+
+Training Duration   : 4499.75 seconds
+Testing Duration    : 5.93 seconds
+Prediction Duration : 13.01 seconds
+Epochs Completed    : 30
+
+================================================================================
+RESULT FILES SAVED
+================================================================================
+✓ Accuracy.png
+✓ AlexNet_NDA_Best.keras
+✓ AlexNet_NDA_Final.keras
+✓ Class_Mapping.csv
+✓ Classification_Report.csv
+✓ Complete_Log.txt
+✓ Confusion_Matrix.png
+✓ Dataset_Distribution.csv
+✓ Final_Metrics.csv
+✓ Loss.png
+✓ Model_Summary.txt
+✓ Run_Information.txt
+✓ Train_Test_Validation_Split.csv
+✓ Training_History.csv
+
+Results Folder:
+C:\Users\E028.6\Downloads\Phase-3\Results\02_AlexNet_NDA
+================================================================================
+EXPERIMENT COMPLETED
+================================================================================

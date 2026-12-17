@@ -1,0 +1,129 @@
+
+PHASE 3 - VGG16 NDA
+===================
+
+Technology:
+VGG16
+
+Mode:
+NDA - Without Data Augmentation
+
+All Fruits Together:
+YES
+
+Number of Classes:
+15
+
+Dataset:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Original Train Source:
+31347
+
+Training Images:
+28212
+
+Validation Images:
+3135
+
+Testing Images:
+6835
+
+Total Images:
+38182
+
+Original Train Percentage:
+82.0989%
+
+Training Percentage:
+73.8882%
+
+Validation Percentage:
+8.2107%
+
+Testing Percentage:
+17.9011%
+
+Input Size:
+128x128
+
+Batch Size:
+64
+
+Configured Epochs:
+30
+
+Completed Epochs:
+30
+
+Pretrained ImageNet:
+YES
+
+VGG16 Backbone:
+FROZEN
+
+Classifier Head:
+TRAINED
+
+Data Augmentation:
+FALSE
+
+EarlyStopping:
+OFF
+
+Validation Loss:
+0.074740
+
+Validation Accuracy:
+96.0447%
+
+Test Loss:
+0.428040
+
+Test Accuracy:
+72.1287%
+
+Weighted Precision:
+81.7494%
+
+Weighted Recall:
+72.1287%
+
+Weighted F1:
+66.1321%
+
+Macro Precision:
+82.1224%
+
+Macro Recall:
+83.7647%
+
+Macro F1:
+79.4158%
+
+Best Training Accuracy:
+97.0190%
+
+Best Validation Accuracy:
+96.0447%
+
+Best Training Loss:
+0.056652
+
+Best Validation Loss:
+0.074225
+
+Best Validation Epoch:
+11
+
+Training Duration:
+8290.77 seconds
+
+Validation Evaluation Duration:
+29.68 seconds
+
+Testing Duration:
+61.07 seconds
+
+Prediction Duration:
+64.09 seconds

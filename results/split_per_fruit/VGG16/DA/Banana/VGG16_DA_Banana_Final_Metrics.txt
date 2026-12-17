@@ -1,0 +1,36 @@
+VGG16 - Banana
+WITH DATA AUGMENTATION
+======================================================================
+
+Fruit: Banana
+Technology: VGG16
+Mode: DA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: TRUE
+EarlyStopping: OFF
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+
+Validation Loss: 0.115827
+Validation Accuracy: 94.0390%
+
+Test Loss: 0.112935
+Test Accuracy: 94.3748%
+Precision: 94.6698%
+Recall: 94.3748%
+F1 Score: 94.3001%
+
+Best Training Accuracy: 94.4791%
+Best Validation Accuracy: 94.0390%
+Best Training Loss: 0.108111
+Best Validation Loss: 0.113560
+Best Validation Epoch: 21
+Training Time: 118.22 minutes

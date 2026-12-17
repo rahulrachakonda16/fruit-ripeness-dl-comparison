@@ -1,0 +1,15 @@
+Fruit: Strawberry
+Technology: RCCNet
+Mode: DA
+Data Augmentation: TRUE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Strawberry
+Detected layout: CLASS_ONLY
+
+Original Train Images: 240
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+Epochs Configured: 30
+Epochs Completed: 8
+Training Time Minutes: 0.07

@@ -1,0 +1,16 @@
+Class_ID,Class_Name,Train_Images,Test_Images,Total_Images
+0,Banana Ripe,5667,1416,7083
+1,Banana Unripe,12172,2001,14173
+2,Banana Rotten,9160,2289,11449
+3,Orange Ripe,1207,281,1488
+4,Orange Unripe,1054,331,1385
+5,Orange Rotten,1366,325,1691
+6,Green Apple Ripe,81,32,113
+7,Green Apple Unripe,80,20,100
+8,Green Apple Rotten,80,20,100
+9,Red Apple Ripe,80,20,100
+10,Red Apple Unripe,80,20,100
+11,Red Apple Rotten,80,20,100
+12,Strawberry Ripe,80,20,100
+13,Strawberry Unripe,80,20,100
+14,Strawberry Rotten,80,20,100

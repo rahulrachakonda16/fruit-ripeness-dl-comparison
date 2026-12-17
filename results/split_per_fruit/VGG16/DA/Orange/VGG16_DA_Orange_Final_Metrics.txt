@@ -1,0 +1,36 @@
+VGG16 - Orange
+WITH DATA AUGMENTATION
+======================================================================
+
+Fruit: Orange
+Technology: VGG16
+Mode: DA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: TRUE
+EarlyStopping: OFF
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+
+Validation Loss: 0.040521
+Validation Accuracy: 99.1803%
+
+Test Loss: 0.034478
+Test Accuracy: 98.9047%
+Precision: 98.9403%
+Recall: 98.9047%
+F1 Score: 98.9088%
+
+Best Training Accuracy: 99.5738%
+Best Validation Accuracy: 99.1803%
+Best Training Loss: 0.012481
+Best Validation Loss: 0.025100
+Best Validation Epoch: 4
+Training Time: 16.32 minutes

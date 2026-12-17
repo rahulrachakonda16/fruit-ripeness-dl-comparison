@@ -1,0 +1,12 @@
+AlexNet - Banana
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9986    0.9809    0.9897      1417
+      Unripe     0.9001    0.9979    0.9465      2835
+      Rotten     0.9836    0.8620    0.9188      2290
+
+    accuracy                         0.9467      6542
+   macro avg     0.9607    0.9469    0.9516      6542
+weighted avg     0.9506    0.9467    0.9461      6542

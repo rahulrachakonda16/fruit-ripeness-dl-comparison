@@ -1,0 +1,16 @@
+Fruit: Red Apple
+Technology: AlexNet
+Mode: NDA
+Data Augmentation: FALSE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Red Apple
+Detected Layout: CLASS_ONLY
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Completed Epochs: 7

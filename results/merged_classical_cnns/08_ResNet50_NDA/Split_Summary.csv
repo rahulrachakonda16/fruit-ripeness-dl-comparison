@@ -1,0 +1,2 @@
+Dataset,Classes,Original_Train,Validation,Final_Train,Test,Total,Train_Percentage,Validation_Percentage,Test_Percentage
+Merged Fruit Dataset,15,31347,3135,28212,6835,38182,73.88821957990676,8.210675187261012,17.901105232832222

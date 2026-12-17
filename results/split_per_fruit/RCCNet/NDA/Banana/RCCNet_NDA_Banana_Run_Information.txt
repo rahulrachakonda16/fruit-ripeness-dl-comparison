@@ -1,0 +1,17 @@
+Fruit: Banana
+Technology: RCCNet
+Mode: NDA
+Data Augmentation: FALSE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Banana
+Detected Layout: CLASS_ONLY
+
+Original Training Images: 26164
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+Image Size: 32x32
+Batch Size: 64
+Configured Epochs: 30
+Completed Epochs: 20
+Training Time Minutes: 10.10

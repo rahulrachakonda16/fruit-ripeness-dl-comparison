@@ -1,0 +1,17 @@
+Fruit: Orange
+Technology: RCCNet
+Mode: NDA
+Data Augmentation: FALSE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Orange
+Detected Layout: CLASS_ONLY
+
+Original Training Images: 3651
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+Image Size: 32x32
+Batch Size: 64
+Configured Epochs: 30
+Completed Epochs: 24
+Training Time Minutes: 1.74

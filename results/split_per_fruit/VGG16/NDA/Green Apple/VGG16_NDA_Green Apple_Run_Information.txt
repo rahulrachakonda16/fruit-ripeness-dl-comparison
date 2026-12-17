@@ -1,0 +1,22 @@
+Fruit: Green Apple
+Technology: VGG16
+Mode: NDA
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Dataset Fruit Folder: C:\Users\E028.6\Downloads\Fruit\Green Apple
+Dataset Layout: CLASS_ONLY
+
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: FALSE
+EarlyStopping: OFF
+Batch Size: 64
+Configured Epochs: 30
+Completed Epochs: 30
+
+Dataset Counts:
+Training: 225
+Validation: 25
+Testing: 63
+Total: 313

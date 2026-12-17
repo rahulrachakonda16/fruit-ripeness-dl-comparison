@@ -1,0 +1,45 @@
+ResNet50 - Orange
+WITH DATA AUGMENTATION
+============================================================
+
+Fruit: Orange
+Technology: ResNet50
+Mode: DA
+Image Size: 224x224
+Batch Size: 32
+Maximum Total Epochs: 30
+Stage 1 Maximum: 10
+Stage 2 Maximum: 20
+Early Stopping: ON
+
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+
+Validation Loss: 0.184600
+Validation Accuracy: 93.7158%
+
+Test Loss: 0.148909
+Test Accuracy: 94.6331%
+Precision: 94.7802%
+Recall: 94.6331%
+F1 Score: 94.6708%
+Confusion Matrix Accuracy: 94.6331%
+
+Best Training Accuracy: 93.5160%
+Best Validation Accuracy: 93.7158%
+Best Training Loss: 0.166033
+Best Validation Loss: 0.170755
+Best Validation Epoch: 18
+Completed Epochs: 24
+Stage 1 Time: 10.15 minutes
+Stage 2 Time: 20.31 minutes
+Total Training Time: 30.47 minutes
+
+Data Augmentation:
+Horizontal Flip
+Random Rotation 0.08
+Random Zoom 0.10
+Random Translation 0.05
+Random Contrast 0.10

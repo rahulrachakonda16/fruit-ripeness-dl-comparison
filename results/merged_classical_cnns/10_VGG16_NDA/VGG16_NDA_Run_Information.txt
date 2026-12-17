@@ -1,0 +1,75 @@
+
+PHASE 3 RUN INFORMATION
+=======================
+
+File:
+10_VGG16_NDA.py
+
+Technology:
+VGG16
+
+Mode:
+NDA
+
+Dataset:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Train Folder:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+
+Test Folder:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+
+Classes:
+15
+
+Input Size:
+128x128
+
+Batch Size:
+64
+
+Configured Epochs:
+30
+
+Completed Epochs:
+30
+
+Pretrained ImageNet:
+YES
+
+VGG16 Backbone:
+FROZEN
+
+Classifier Head:
+TRAINED
+
+Data Augmentation:
+FALSE
+
+EarlyStopping:
+OFF
+
+Validation:
+10% of original Train source
+
+Random State:
+42
+
+Original Train Source:
+31347
+
+Training:
+28212
+
+Validation:
+3135
+
+Testing:
+6835
+
+Total:
+38182
+
+Results:
+C:\Users\E028.6\Downloads\Phase-3-Results\10_VGG16_NDA

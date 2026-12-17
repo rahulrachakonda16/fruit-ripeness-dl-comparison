@@ -1,0 +1,37 @@
+RCCNet - Green Apple
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Green Apple
+Technology: RCCNet
+Mode: NDA
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+
+Validation Loss: 1.079062
+Validation Accuracy: 40.0000%
+
+Test Loss: 1.119609
+Test Accuracy: 25.3968%
+Precision: 11.2875%
+Recall: 25.3968%
+F1 Score: 15.6288%
+Confusion Matrix Accuracy: 25.3968%
+
+Best Training Accuracy: 100.0000%
+Best Validation Accuracy: 40.0000%
+Best Training Loss: 0.023637
+Best Validation Loss: 1.061461
+Best Validation Epoch: 4
+Configured Epochs: 30
+Completed Epochs: 10
+
+Data Augmentation: FALSE
+No rotation
+No zoom
+No horizontal flip
+No translation
+No contrast augmentation

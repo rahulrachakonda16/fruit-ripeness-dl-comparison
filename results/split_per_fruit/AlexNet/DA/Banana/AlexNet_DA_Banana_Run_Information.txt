@@ -1,0 +1,16 @@
+Fruit: Banana
+Technology: AlexNet
+Mode: DA
+Data Augmentation: TRUE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Banana
+Detected Layout: CLASS_ONLY
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Completed Epochs: 30

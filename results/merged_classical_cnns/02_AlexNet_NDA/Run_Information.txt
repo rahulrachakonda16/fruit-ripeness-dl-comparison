@@ -1,0 +1,37 @@
+================================================================================
+PHASE 3 - EXPERIMENT 2
+ALEXNET + NO DATA AUGMENTATION
+================================================================================
+
+Experiment Name : 02_AlexNet_NDA
+Model           : AlexNet
+Data Augmentation : DISABLED
+Dataset Path    : C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Results Path    : C:\Users\E028.6\Downloads\Phase-3\Results\02_AlexNet_NDA
+Image Size      : (128, 128)
+Batch Size      : 32
+Maximum Epochs  : 30
+Validation Split: 10.00%
+Learning Rate   : 0.001
+Random Seed     : 42
+
+Total Images    : 38182
+Original Train  : 31347
+Original Test   : 6835
+Training Used   : 28212
+Validation Used : 3135
+
+Accuracy        : 0.661595
+Weighted Precision: 0.523749
+Weighted Recall : 0.661595
+Weighted F1     : 0.565891
+Macro Precision : 0.593700
+Macro Recall    : 0.678631
+Macro F1        : 0.613430
+
+Training Duration: 4499.75 seconds
+Testing Duration : 5.93 seconds
+Prediction Time  : 13.01 seconds
+Total Duration   : 1:15:24.171108
+Start Time       : 2026-08-30 19:53:23.380438
+End Time         : 2026-08-30 21:08:47.551546

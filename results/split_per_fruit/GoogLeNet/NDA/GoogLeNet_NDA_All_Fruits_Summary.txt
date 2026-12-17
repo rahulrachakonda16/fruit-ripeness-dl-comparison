@@ -1,0 +1,88 @@
+GOOGLENET - WITHOUT DATA AUGMENTATION
+STANDARD VERSION
+==========================================================================================
+
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Technology: GoogLeNet
+Mode: NDA
+Input Size: 128x128
+Batch Size: 64
+Configured Epochs: 30
+EarlyStopping: OFF
+Data Augmentation: FALSE
+
+----------------------------------------------------------------------
+Fruit: Banana
+Status: COMPLETED
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+Test Accuracy: 94.4971%
+Test Loss: 0.109765
+Precision: 94.9268%
+Recall: 94.4971%
+F1 Score: 94.4264%
+Completed Epochs: 30
+Training Minutes: 157.88
+
+----------------------------------------------------------------------
+Fruit: Orange
+Status: COMPLETED
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+Test Accuracy: 99.4524%
+Test Loss: 0.012896
+Precision: 99.4564%
+Recall: 99.4524%
+F1 Score: 99.4522%
+Completed Epochs: 30
+Training Minutes: 22.53
+
+----------------------------------------------------------------------
+Fruit: Green Apple
+Status: COMPLETED
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+Test Accuracy: 38.0952%
+Test Loss: 1.254551
+Precision: 54.7981%
+Recall: 38.0952%
+F1 Score: 32.0172%
+Completed Epochs: 30
+Training Minutes: 1.87
+
+----------------------------------------------------------------------
+Fruit: Red Apple
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+Test Accuracy: 56.6667%
+Test Loss: 0.800632
+Precision: 63.6626%
+Recall: 56.6667%
+F1 Score: 50.7520%
+Completed Epochs: 30
+Training Minutes: 1.83
+
+----------------------------------------------------------------------
+Fruit: Strawberry
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+Test Accuracy: 45.0000%
+Test Loss: 2.233931
+Precision: 31.6667%
+Recall: 45.0000%
+F1 Score: 36.1111%
+Completed Epochs: 30
+Training Minutes: 1.80
+

@@ -1,0 +1,92 @@
+RESNET50 - WITHOUT DATA AUGMENTATION
+STANDARD RESEARCH VERSION
+==========================================================================================
+
+Dataset Root:
+C:\Users\E028.6\Downloads\Fruit
+
+Technology: ResNet50
+Mode: NDA
+Image Size: 224x224
+Batch Size: 32
+Stage 1 Maximum Epochs: 10
+Stage 2 Maximum Epochs: 20
+Maximum Total Epochs: 30
+EarlyStopping: ON
+Data Augmentation: FALSE
+
+----------------------------------------------------------------------
+Fruit: Banana
+Status: COMPLETED
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Test Accuracy: 91.4705%
+Test Loss: 0.194068
+Precision: 91.4829%
+Recall: 91.4705%
+F1 Score: 91.4123%
+Best Validation Accuracy: 91.6316%
+Best Validation Epoch: 20
+Completed Epochs: 26
+
+----------------------------------------------------------------------
+Fruit: Orange
+Status: COMPLETED
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Test Accuracy: 95.8379%
+Test Loss: 0.117464
+Precision: 95.8846%
+Recall: 95.8379%
+F1 Score: 95.8389%
+Best Validation Accuracy: 96.4481%
+Best Validation Epoch: 21
+Completed Epochs: 27
+
+----------------------------------------------------------------------
+Fruit: Green Apple
+Status: COMPLETED
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Test Accuracy: 57.1429%
+Test Loss: 1.320035
+Precision: 38.9703%
+Recall: 57.1429%
+F1 Score: 45.7114%
+Best Validation Accuracy: 60.0000%
+Best Validation Epoch: 4
+Completed Epochs: 16
+
+----------------------------------------------------------------------
+Fruit: Red Apple
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 66.6667%
+Test Loss: 1.012465
+Precision: 50.0000%
+Recall: 66.6667%
+F1 Score: 55.5556%
+Best Validation Accuracy: 58.3333%
+Best Validation Epoch: 2
+Completed Epochs: 14
+
+----------------------------------------------------------------------
+Fruit: Strawberry
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 76.6667%
+Test Loss: 0.639205
+Precision: 82.2917%
+Recall: 76.6667%
+F1 Score: 74.3590%
+Best Validation Accuracy: 95.8333%
+Best Validation Epoch: 11
+Completed Epochs: 17
+

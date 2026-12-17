@@ -1,0 +1,42 @@
+PHASE 3 - RESNET50 NDA
+================================================================================
+
+Start Time: 2026-08-31 08:33:44.546807
+End Time: 2026-08-31 11:13:24.726611
+
+Dataset Root:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Training Folder:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+
+Testing Folder:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+
+Number of Classes: 15
+Image Size: 224x224
+Batch Size: 32
+Configured Epochs: 30
+Completed Epochs: 16
+Data Augmentation: FALSE
+
+Training Strategy:
+Stage 1 - Frozen ResNet50
+Stage 2 - Fine-tuning final 30 layers
+
+Training Images: 28212
+Validation Images: 3135
+Testing Images: 6835
+Total Images: 38182
+
+Test Accuracy: 73.6211%
+Weighted Precision: 82.9987%
+Weighted Recall: 73.6211%
+Weighted F1: 68.8879%
+Macro Precision: 82.5836%
+Macro Recall: 86.4738%
+Macro F1: 80.5426%
+
+Training Duration: 9304.35 seconds
+Testing Duration: 106.62 seconds
+Prediction Duration: 113.21 seconds

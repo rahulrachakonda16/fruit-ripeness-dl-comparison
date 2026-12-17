@@ -1,0 +1,24 @@
+VGG16 - 15 CLASS MERGED FRUIT DATASET
+WITH DATA AUGMENTATION
+
+                    precision    recall  f1-score   support
+
+       Banana Ripe     0.9790    0.9859    0.9824      1416
+     Banana Unripe     0.9738    0.5007    0.6614      2001
+     Banana Rotten     0.6913    0.9812    0.8111      2289
+       Orange Ripe     0.9623    1.0000    0.9808       281
+     Orange Unripe     0.9923    0.7795    0.8731       331
+     Orange Rotten     0.9969    1.0000    0.9985       325
+  Green Apple Ripe     0.9062    0.9062    0.9062        32
+Green Apple Unripe     0.2581    0.8000    0.3902        20
+Green Apple Rotten     0.8571    0.9000    0.8780        20
+    Red Apple Ripe     0.8636    0.9500    0.9048        20
+  Red Apple Unripe     0.5862    0.8500    0.6939        20
+  Red Apple Rotten     0.9412    0.8000    0.8649        20
+   Strawberry Ripe     1.0000    1.0000    1.0000        20
+ Strawberry Unripe     0.6207    0.9000    0.7347        20
+ Strawberry Rotten     0.9048    0.9500    0.9268        20
+
+          accuracy                         0.8310      6835
+         macro avg     0.8356    0.8869    0.8405      6835
+      weighted avg     0.8763    0.8310    0.8218      6835

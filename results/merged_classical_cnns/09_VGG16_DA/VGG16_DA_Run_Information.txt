@@ -1,0 +1,70 @@
+
+FILE:
+07_VGG16_DA.py
+
+TECHNOLOGY:
+VGG16
+
+MODE:
+DA - Data Augmentation
+
+DATASET ROOT:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+TRAIN ROOT:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+
+TEST ROOT:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+
+CLASSES:
+15
+
+CLASS NAMES:
+Banana Ripe, Banana Unripe, Banana Rotten, Orange Ripe, Orange Unripe, Orange Rotten, Green Apple Ripe, Green Apple Unripe, Green Apple Rotten, Red Apple Ripe, Red Apple Unripe, Red Apple Rotten, Strawberry Ripe, Strawberry Unripe, Strawberry Rotten
+
+INPUT SIZE:
+128x128
+
+BATCH SIZE:
+64
+
+CONFIGURED EPOCHS:
+30
+
+COMPLETED EPOCHS:
+30
+
+PRETRAINED IMAGENET:
+YES
+
+VGG16 BACKBONE:
+FROZEN
+
+CLASSIFIER HEAD:
+TRAINED
+
+DATA AUGMENTATION:
+TRUE
+
+AUGMENTATION SETTINGS:
+Horizontal Flip
+Random Rotation = 0.08
+Random Zoom = 0.10
+Random Translation = 0.05
+Random Contrast = 0.10
+
+TRAINING SPLIT:
+82.10%
+
+TESTING SPLIT:
+17.90%
+
+VALIDATION:
+NONE
+
+RANDOM STATE:
+42
+
+RESULTS ROOT:
+C:\Users\E028.6\Downloads\Phase-3-Results\07_VGG16_DA

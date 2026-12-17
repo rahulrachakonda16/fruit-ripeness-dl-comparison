@@ -1,0 +1,22 @@
+Metric,Value
+Test Accuracy,0.7644476956839795
+Test Loss,0.4706386625766754
+Weighted Precision,0.8483464552989398
+Weighted Recall,0.7644476956839795
+Weighted F1,0.7348252792369839
+Macro Precision,0.8037802744229453
+Macro Recall,0.8253531818569241
+Macro F1,0.7882916475770592
+Best Training Accuracy,0.9705444574356079
+Best Validation Accuracy,0.9582136869430542
+Best Training Loss,0.053340621292591095
+Best Validation Loss,0.08949440717697144
+Best Validation Epoch,24
+Training Duration Seconds,5379.244138799957
+Testing Duration Seconds,11.800774800009094
+Prediction Duration Seconds,10.562364000012167
+Epochs Completed,30
+Training Images,28212
+Validation Images,3135
+Test Images,6835
+Total Dataset Images,38182

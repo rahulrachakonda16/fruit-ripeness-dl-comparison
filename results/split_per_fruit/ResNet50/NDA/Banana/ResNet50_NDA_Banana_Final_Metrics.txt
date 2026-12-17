@@ -1,0 +1,39 @@
+ResNet50 - Banana
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Banana
+Technology: ResNet50
+Mode: NDA
+Image Size: 224x224
+Batch Size: 32
+Maximum Total Epochs: 30
+Stage 1 Maximum: 10
+Stage 2 Maximum: 20
+Early Stopping: ON
+Data Augmentation: FALSE
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+
+Validation Loss: 0.197810
+Validation Accuracy: 91.6316%
+
+Test Loss: 0.194068
+Test Accuracy: 91.4705%
+Precision: 91.4829%
+Recall: 91.4705%
+F1 Score: 91.4123%
+Confusion Matrix Accuracy: 91.4705%
+
+Best Training Accuracy: 94.5216%
+Best Validation Accuracy: 91.6316%
+Best Training Loss: 0.125319
+Best Validation Loss: 0.192380
+Best Validation Epoch: 20
+Completed Epochs: 26
+Stage 1 Time: 68.78 minutes
+Stage 2 Time: 162.70 minutes
+Total Training Time: 231.48 minutes

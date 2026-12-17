@@ -1,0 +1,12 @@
+GoogLeNet - Orange
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9799    0.9832    0.9816       298
+      Unripe     1.0000    0.9964    0.9982       277
+      Rotten     0.9852    0.9852    0.9852       338
+
+    accuracy                         0.9880       913
+   macro avg     0.9884    0.9883    0.9883       913
+weighted avg     0.9880    0.9880    0.9880       913

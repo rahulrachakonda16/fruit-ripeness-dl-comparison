@@ -1,0 +1,14 @@
+Metric,Value
+Test Accuracy,0.6615947329919531
+Test Loss,0.5358853936195374
+Weighted Precision,0.5237486652038414
+Weighted Recall,0.6615947329919531
+Weighted F1,0.5658911389515843
+Macro Precision,0.5937003164467127
+Macro Recall,0.6786305575628959
+Macro F1,0.6134296278434703
+Training Duration Seconds,4499.748998100054
+Testing Duration Seconds,5.929963000002317
+Prediction Duration Seconds,13.013932600035332
+Epochs Completed,30
+Total Test Images,6835

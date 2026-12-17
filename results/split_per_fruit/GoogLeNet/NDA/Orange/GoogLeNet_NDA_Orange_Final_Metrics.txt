@@ -1,0 +1,34 @@
+GoogLeNet - Orange
+WITHOUT DATA AUGMENTATION
+======================================================================
+
+Technology: GoogLeNet
+Mode: NDA
+Input Size: 128x128
+Batch Size: 64
+Data Augmentation: FALSE
+Configured Epochs: 30
+Completed Epochs: 30
+EarlyStopping: OFF
+
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+
+Validation Accuracy: 99.7268%
+Validation Loss: 0.016270
+
+Test Accuracy: 99.4524%
+Test Loss: 0.012896
+Precision: 99.4564%
+Recall: 99.4524%
+F1 Score: 99.4522%
+Confusion Matrix Accuracy: 99.4524%
+
+Best Training Accuracy: 99.8782%
+Best Validation Accuracy: 99.7268%
+Best Training Loss: 0.002989
+Best Validation Loss: 0.009213
+Best Validation Epoch: 13
+Training Time: 22.53 minutes

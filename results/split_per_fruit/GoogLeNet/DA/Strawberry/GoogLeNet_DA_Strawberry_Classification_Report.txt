@@ -1,0 +1,12 @@
+GoogLeNet - Strawberry
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.0000    0.0000    0.0000        20
+      Unripe     0.3611    0.6500    0.4643        20
+      Rotten     0.5833    0.7000    0.6364        20
+
+    accuracy                         0.4500        60
+   macro avg     0.3148    0.4500    0.3669        60
+weighted avg     0.3148    0.4500    0.3669        60

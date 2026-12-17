@@ -1,0 +1,37 @@
+RCCNet - Banana
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Banana
+Technology: RCCNet
+Mode: NDA
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+
+Validation Loss: 0.133992
+Validation Accuracy: 93.8479%
+
+Test Loss: 0.138287
+Test Accuracy: 93.6717%
+Precision: 93.9643%
+Recall: 93.6717%
+F1 Score: 93.5972%
+Confusion Matrix Accuracy: 93.6717%
+
+Best Training Accuracy: 96.1694%
+Best Validation Accuracy: 93.8479%
+Best Training Loss: 0.075386
+Best Validation Loss: 0.133992
+Best Validation Epoch: 13
+Configured Epochs: 30
+Completed Epochs: 20
+
+Data Augmentation: FALSE
+No rotation
+No zoom
+No horizontal flip
+No translation
+No contrast augmentation

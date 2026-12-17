@@ -1,0 +1,45 @@
+PHASE 3 - RESNET50 NDA
+MERGED FRUIT DATASET - 15 CLASSES
+================================================================================
+
+Dataset:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Technology: ResNet50
+Mode: NDA
+Data Augmentation: FALSE
+
+Number of Classes: 15
+Training Images: 28212
+Validation Images: 3135
+Test Images: 6835
+Total Images: 38182
+
+Validation Loss: 0.063876
+Validation Accuracy: 96.3636%
+
+Test Loss: 0.409906
+Test Accuracy: 73.6211%
+
+Weighted Precision: 82.9987%
+Weighted Recall: 73.6211%
+Weighted F1: 68.8879%
+
+Macro Precision: 82.5836%
+Macro Recall: 86.4738%
+Macro F1: 80.5426%
+
+Best Training Accuracy: 97.1182%
+Best Validation Accuracy: 96.3636%
+Best Training Loss: 0.052949
+Best Validation Loss: 0.063876
+Best Validation Epoch: 9
+
+Configured Epochs: 30
+Completed Epochs: 16
+
+Stage 1 Time: 82.19 minutes
+Stage 2 Time: 72.89 minutes
+Total Training Time: 155.07 minutes
+Testing Time: 106.62 seconds
+Prediction Time: 113.21 seconds

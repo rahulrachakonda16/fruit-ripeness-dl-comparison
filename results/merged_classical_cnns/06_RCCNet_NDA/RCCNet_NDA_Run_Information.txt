@@ -1,0 +1,18 @@
+
+File: 06_RCCNet_NDA.py
+Technology: RCCNet
+Mode: NDA
+Dataset: C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Train: C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+Test: C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+Classes: 15
+Image Size: 32x32
+Batch Size: 64
+Maximum Epochs: 30
+Train/Test: Existing folders used directly
+Additional Validation Split: None
+Data Augmentation: FALSE
+Optimizer: Adam
+Initial Learning Rate: 0.001
+Random State: 42
+Results: C:\Users\E028.6\Downloads\Phase-3-Results\06_RCCNet_NDA

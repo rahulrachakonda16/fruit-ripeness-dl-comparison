@@ -1,0 +1,6 @@
+Split,Images,Percentage_of_Total
+Original Train Source,31347,82.09889476716778
+Training,28212,73.88821957990676
+Validation,3135,8.210675187261012
+Testing,6835,17.901105232832222
+Total,38182,100.0

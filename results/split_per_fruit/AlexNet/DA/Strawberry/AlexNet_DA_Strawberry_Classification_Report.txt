@@ -1,0 +1,12 @@
+AlexNet - Strawberry
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.8750    0.7000    0.7778        20
+      Unripe     0.8889    0.4000    0.5517        20
+      Rotten     0.5429    0.9500    0.6909        20
+
+    accuracy                         0.6833        60
+   macro avg     0.7689    0.6833    0.6735        60
+weighted avg     0.7689    0.6833    0.6735        60

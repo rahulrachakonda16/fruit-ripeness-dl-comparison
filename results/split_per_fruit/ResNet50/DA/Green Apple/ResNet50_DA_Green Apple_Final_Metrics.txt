@@ -1,0 +1,45 @@
+ResNet50 - Green Apple
+WITH DATA AUGMENTATION
+============================================================
+
+Fruit: Green Apple
+Technology: ResNet50
+Mode: DA
+Image Size: 224x224
+Batch Size: 32
+Maximum Total Epochs: 30
+Stage 1 Maximum: 10
+Stage 2 Maximum: 20
+Early Stopping: ON
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+
+Validation Loss: 1.406785
+Validation Accuracy: 60.0000%
+
+Test Loss: 1.456657
+Test Accuracy: 57.1429%
+Precision: 40.5800%
+Recall: 57.1429%
+F1 Score: 46.4171%
+Confusion Matrix Accuracy: 57.1429%
+
+Best Training Accuracy: 91.1111%
+Best Validation Accuracy: 60.0000%
+Best Training Loss: 0.284983
+Best Validation Loss: 1.012509
+Best Validation Epoch: 9
+Completed Epochs: 16
+Stage 1 Time: 0.83 minutes
+Stage 2 Time: 0.66 minutes
+Total Training Time: 1.49 minutes
+
+Data Augmentation:
+Horizontal Flip
+Random Rotation 0.08
+Random Zoom 0.10
+Random Translation 0.05
+Random Contrast 0.10

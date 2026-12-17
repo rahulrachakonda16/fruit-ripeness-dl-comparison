@@ -1,0 +1,33 @@
+GoogLeNet - Strawberry
+WITH DATA AUGMENTATION
+======================================================================
+
+Technology: GoogLeNet
+Mode: DA
+Input Size: 128x128
+Batch Size: 64
+Data Augmentation: TRUE
+Configured Epochs: 30
+Completed Epochs: 30
+EarlyStopping: OFF
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Accuracy: 50.0000%
+Validation Loss: 1.071818
+
+Test Accuracy: 45.0000%
+Test Loss: 1.080336
+Precision: 31.4815%
+Recall: 45.0000%
+F1 Score: 36.6883%
+
+Best Training Accuracy: 94.4444%
+Best Validation Accuracy: 50.0000%
+Best Training Loss: 0.207654
+Best Validation Loss: 1.071818
+Best Validation Epoch: 6
+Training Time: 1.84 minutes

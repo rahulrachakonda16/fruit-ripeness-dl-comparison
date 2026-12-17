@@ -1,0 +1,125 @@
+
+PHASE 3 - RCCNet DATA AUGMENTATION
+===================================
+
+Dataset:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Technology:
+RCCNet
+
+Mode:
+Data Augmentation
+
+Number of Classes:
+15
+
+Original Train Images:
+31347
+
+Training Images:
+28212
+
+Validation Images:
+3135
+
+Test Images:
+6835
+
+Total Images:
+38182
+
+Training Split:
+73.89%
+
+Validation Split:
+8.21%
+
+Testing Split:
+17.90%
+
+-----------------------------------
+FINAL TEST RESULTS
+-----------------------------------
+
+Test Loss:
+0.560351
+
+Test Accuracy:
+69.2296%
+
+Weighted Precision:
+82.4977%
+
+Weighted Recall:
+69.2296%
+
+Weighted F1:
+62.9114%
+
+Macro Precision:
+76.1279%
+
+Macro Recall:
+71.4863%
+
+Macro F1:
+69.3187%
+
+Confusion Matrix Accuracy:
+69.2296%
+
+-----------------------------------
+TRAINING
+-----------------------------------
+
+Epochs Configured:
+30
+
+Epochs Completed:
+30
+
+Best Training Accuracy:
+96.1754%
+
+Best Validation Accuracy:
+95.0877%
+
+Best Training Loss:
+0.082055
+
+Best Validation Loss:
+0.114199
+
+Best Validation Epoch:
+28
+
+Training Duration:
+1073.45 seconds
+
+Training Duration:
+17.89 minutes
+
+Testing Duration:
+2.35 seconds
+
+Prediction Duration:
+1.63 seconds
+
+-----------------------------------
+DATA AUGMENTATION
+-----------------------------------
+
+Horizontal Flip
+Random Rotation
+Random Zoom
+Random Translation
+Random Contrast
+
+Augmentation is applied only during training.
+
+-----------------------------------
+RESULTS
+-----------------------------------
+
+C:\Users\E028.6\Downloads\Phase-3-Results\05_RCCNet_DA

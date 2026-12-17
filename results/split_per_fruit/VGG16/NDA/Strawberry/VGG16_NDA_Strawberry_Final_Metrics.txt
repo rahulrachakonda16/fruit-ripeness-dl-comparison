@@ -1,0 +1,35 @@
+VGG16 - Strawberry
+WITHOUT DATA AUGMENTATION
+======================================================================
+
+Technology: VGG16
+Mode: NDA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: FALSE
+EarlyStopping: OFF
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 0.021282
+Validation Accuracy: 100.0000%
+
+Test Loss: 0.297129
+Test Accuracy: 93.3333%
+Precision: 94.4444%
+Recall: 93.3333%
+F1 Score: 93.2660%
+
+Best Training Accuracy: 100.0000%
+Best Validation Accuracy: 100.0000%
+Best Training Loss: 0.006494
+Best Validation Loss: 0.003068
+Best Validation Epoch: 3
+Training Time: 1.13 minutes

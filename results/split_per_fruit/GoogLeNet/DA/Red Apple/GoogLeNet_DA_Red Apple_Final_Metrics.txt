@@ -1,0 +1,33 @@
+GoogLeNet - Red Apple
+WITH DATA AUGMENTATION
+======================================================================
+
+Technology: GoogLeNet
+Mode: DA
+Input Size: 128x128
+Batch Size: 64
+Data Augmentation: TRUE
+Configured Epochs: 30
+Completed Epochs: 30
+EarlyStopping: OFF
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Accuracy: 45.8333%
+Validation Loss: 1.168328
+
+Test Accuracy: 46.6667%
+Test Loss: 1.130152
+Precision: 46.1538%
+Recall: 46.6667%
+F1 Score: 37.5661%
+
+Best Training Accuracy: 97.2222%
+Best Validation Accuracy: 45.8333%
+Best Training Loss: 0.082057
+Best Validation Loss: 1.133898
+Best Validation Epoch: 11
+Training Time: 1.95 minutes

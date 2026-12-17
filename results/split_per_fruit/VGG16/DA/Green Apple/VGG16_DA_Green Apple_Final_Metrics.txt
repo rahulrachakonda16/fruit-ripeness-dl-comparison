@@ -1,0 +1,36 @@
+VGG16 - Green Apple
+WITH DATA AUGMENTATION
+======================================================================
+
+Fruit: Green Apple
+Technology: VGG16
+Mode: DA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: TRUE
+EarlyStopping: OFF
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+
+Validation Loss: 0.027835
+Validation Accuracy: 100.0000%
+
+Test Loss: 0.094751
+Test Accuracy: 93.6508%
+Precision: 93.6508%
+Recall: 93.6508%
+F1 Score: 93.6508%
+
+Best Training Accuracy: 100.0000%
+Best Validation Accuracy: 100.0000%
+Best Training Loss: 0.007030
+Best Validation Loss: 0.001248
+Best Validation Epoch: 15
+Training Time: 1.16 minutes

@@ -1,0 +1,89 @@
+ALEXNET - DATA AUGMENTATION
+STANDARD RESEARCH VERSION
+==========================================================================================
+
+Dataset Root:
+C:\Users\E028.6\Downloads\Fruit
+
+Technology: AlexNet
+Mode: DA
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+
+----------------------------------------------------------------------
+Fruit: Banana
+Status: COMPLETED
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Test Accuracy: 94.6652%
+Test Loss: 0.103428
+Precision: 95.0639%
+Recall: 94.6652%
+F1 Score: 94.6136%
+Best Validation Accuracy: 94.4211%
+Best Validation Epoch: 25
+Completed Epochs: 30
+
+----------------------------------------------------------------------
+Fruit: Orange
+Status: COMPLETED
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Test Accuracy: 95.7284%
+Test Loss: 0.106532
+Precision: 95.7486%
+Recall: 95.7284%
+F1 Score: 95.7363%
+Best Validation Accuracy: 95.9016%
+Best Validation Epoch: 12
+Completed Epochs: 18
+
+----------------------------------------------------------------------
+Fruit: Green Apple
+Status: COMPLETED
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Test Accuracy: 36.5079%
+Test Loss: 234.415680
+Precision: 13.3283%
+Recall: 36.5079%
+F1 Score: 19.5275%
+Best Validation Accuracy: 36.0000%
+Best Validation Epoch: 1
+Completed Epochs: 7
+
+----------------------------------------------------------------------
+Fruit: Red Apple
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 33.3333%
+Test Loss: 319.322144
+Precision: 11.1111%
+Recall: 33.3333%
+F1 Score: 16.6667%
+Best Validation Accuracy: 33.3333%
+Best Validation Epoch: 1
+Completed Epochs: 7
+
+----------------------------------------------------------------------
+Fruit: Strawberry
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 68.3333%
+Test Loss: 2.470046
+Precision: 76.8915%
+Recall: 68.3333%
+F1 Score: 67.3470%
+Best Validation Accuracy: 79.1667%
+Best Validation Epoch: 8
+Completed Epochs: 14
+

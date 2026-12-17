@@ -1,0 +1,12 @@
+ResNet50 - Orange
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.8952    0.9463    0.9201       298
+      Unripe     1.0000    0.9711    0.9853       277
+      Rotten     0.9514    0.9260    0.9385       338
+
+    accuracy                         0.9463       913
+   macro avg     0.9489    0.9478    0.9480       913
+weighted avg     0.9478    0.9463    0.9467       913

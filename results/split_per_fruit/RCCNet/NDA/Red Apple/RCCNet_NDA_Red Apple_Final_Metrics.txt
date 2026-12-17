@@ -1,0 +1,37 @@
+RCCNet - Red Apple
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Red Apple
+Technology: RCCNet
+Mode: NDA
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 0.973153
+Validation Accuracy: 54.1667%
+
+Test Loss: 0.966995
+Test Accuracy: 53.3333%
+Precision: 66.8687%
+Recall: 53.3333%
+F1 Score: 46.0327%
+Confusion Matrix Accuracy: 53.3333%
+
+Best Training Accuracy: 100.0000%
+Best Validation Accuracy: 54.1667%
+Best Training Loss: 0.008371
+Best Validation Loss: 0.973153
+Best Validation Epoch: 3
+Configured Epochs: 30
+Completed Epochs: 10
+
+Data Augmentation: FALSE
+No rotation
+No zoom
+No horizontal flip
+No translation
+No contrast augmentation

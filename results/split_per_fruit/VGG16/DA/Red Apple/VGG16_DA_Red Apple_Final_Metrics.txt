@@ -1,0 +1,36 @@
+VGG16 - Red Apple
+WITH DATA AUGMENTATION
+======================================================================
+
+Fruit: Red Apple
+Technology: VGG16
+Mode: DA
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: TRUE
+EarlyStopping: OFF
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 0.013862
+Validation Accuracy: 100.0000%
+
+Test Loss: 0.260681
+Test Accuracy: 93.3333%
+Precision: 93.7879%
+Recall: 93.3333%
+F1 Score: 93.4043%
+
+Best Training Accuracy: 99.5370%
+Best Validation Accuracy: 100.0000%
+Best Training Loss: 0.031694
+Best Validation Loss: 0.000619
+Best Validation Epoch: 3
+Training Time: 1.13 minutes

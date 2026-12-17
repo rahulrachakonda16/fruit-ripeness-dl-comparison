@@ -1,0 +1,18 @@
+Fruit: Green Apple
+Technology: ResNet50
+Mode: NDA
+Data Augmentation: FALSE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Green Apple
+Detected Layout: CLASS_ONLY
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+Image Size: 224x224
+Batch Size: 32
+Stage 1 Maximum Epochs: 10
+Stage 2 Maximum Epochs: 20
+Maximum Total Epochs: 30
+EarlyStopping: ON
+Completed Epochs: 16

@@ -1,0 +1,12 @@
+GoogLeNet - Green Apple
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.0000    0.0000    0.0000        23
+      Unripe     0.8000    0.6000    0.6857        20
+      Rotten     0.3958    0.9500    0.5588        20
+
+    accuracy                         0.4921        63
+   macro avg     0.3986    0.5167    0.4148        63
+weighted avg     0.3796    0.4921    0.3951        63

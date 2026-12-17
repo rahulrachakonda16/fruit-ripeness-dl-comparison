@@ -1,0 +1,35 @@
+AlexNet - Strawberry
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Strawberry
+Technology: AlexNet
+Mode: NDA
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Data Augmentation: FALSE
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Validation Loss: 209.509598
+Validation Accuracy: 33.3333%
+
+Test Loss: 197.126495
+Test Accuracy: 33.3333%
+Precision: 11.1111%
+Recall: 33.3333%
+F1 Score: 16.6667%
+Confusion Matrix Accuracy: 33.3333%
+
+Best Training Accuracy: 87.9630%
+Best Validation Accuracy: 33.3333%
+Best Training Loss: 0.413518
+Best Validation Loss: 73.396614
+Best Validation Epoch: 1
+Completed Epochs: 7
+Training Time: 0.16 minutes

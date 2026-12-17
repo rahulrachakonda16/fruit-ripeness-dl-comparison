@@ -1,0 +1,16 @@
+,Banana Ripe,Banana Unripe,Banana Rotten,Orange Ripe,Orange Unripe,Orange Rotten,Green Apple Ripe,Green Apple Unripe,Green Apple Rotten,Red Apple Ripe,Red Apple Unripe,Red Apple Rotten,Strawberry Ripe,Strawberry Unripe,Strawberry Rotten
+Banana Ripe,1215,0,181,0,17,1,0,0,0,0,0,1,1,0,0
+Banana Unripe,1,213,1787,0,0,0,0,0,0,0,0,0,0,0,0
+Banana Rotten,3,1,2284,0,1,0,0,0,0,0,0,0,0,0,0
+Orange Ripe,0,0,0,280,0,1,0,0,0,0,0,0,0,0,0
+Orange Unripe,2,0,4,5,289,0,3,4,0,0,8,0,0,9,0
+Orange Rotten,0,0,1,4,0,318,0,0,0,0,0,2,0,0,0
+Green Apple Ripe,0,1,0,0,1,0,27,0,0,0,0,0,0,3,0
+Green Apple Unripe,0,0,0,0,8,0,0,2,0,0,5,0,0,5,0
+Green Apple Rotten,0,0,3,0,0,0,4,0,9,0,0,0,0,2,2
+Red Apple Ripe,0,0,0,0,0,0,0,0,0,19,0,1,0,0,0
+Red Apple Unripe,0,0,0,0,4,0,0,0,0,0,13,0,0,3,0
+Red Apple Rotten,0,0,3,1,0,0,0,0,2,4,0,10,0,0,0
+Strawberry Ripe,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0
+Strawberry Unripe,1,0,0,0,1,0,0,0,0,1,1,0,0,15,1
+Strawberry Rotten,0,0,0,0,0,0,0,0,0,0,0,0,0,7,13

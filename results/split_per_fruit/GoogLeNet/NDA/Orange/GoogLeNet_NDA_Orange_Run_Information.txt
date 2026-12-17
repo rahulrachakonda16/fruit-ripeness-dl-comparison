@@ -1,0 +1,18 @@
+Fruit: Orange
+Technology: GoogLeNet
+Mode: NDA
+Data Augmentation: FALSE
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Fruit Folder: C:\Users\E028.6\Downloads\Fruit\Orange
+Dataset Layout: CLASS_ONLY
+Input Size: 128x128
+Batch Size: 64
+Configured Epochs: 30
+EarlyStopping: OFF
+Completed Epochs: 30
+
+Dataset Counts:
+Training: 3285
+Validation: 366
+Testing: 913
+Total: 4564

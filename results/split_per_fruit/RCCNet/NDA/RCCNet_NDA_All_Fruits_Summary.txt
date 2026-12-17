@@ -1,0 +1,91 @@
+RCCNet - WITHOUT DATA AUGMENTATION
+ALL FIVE FRUITS
+==========================================================================================
+
+Dataset Root:
+C:\Users\E028.6\Downloads\Fruit
+
+Fruits:
+  - Banana
+  - Orange
+  - Green Apple
+  - Red Apple
+  - Strawberry
+
+Total experiment time: 12.86 minutes
+
+----------------------------------------------------------------------
+Fruit: Banana
+Status: COMPLETED
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Test Accuracy: 93.6717%
+Test Loss: 0.138287
+Precision: 93.9643%
+Recall: 93.6717%
+F1 Score: 93.5972%
+Best Validation Accuracy: 93.8479%
+Best Validation Epoch: 13
+Completed Epochs: 20
+
+----------------------------------------------------------------------
+Fruit: Orange
+Status: COMPLETED
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Test Accuracy: 98.5746%
+Test Loss: 0.042001
+Precision: 98.5819%
+Recall: 98.5746%
+F1 Score: 98.5760%
+Best Validation Accuracy: 98.3607%
+Best Validation Epoch: 20
+Completed Epochs: 24
+
+----------------------------------------------------------------------
+Fruit: Green Apple
+Status: COMPLETED
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Test Accuracy: 25.3968%
+Test Loss: 1.119609
+Precision: 11.2875%
+Recall: 25.3968%
+F1 Score: 15.6288%
+Best Validation Accuracy: 40.0000%
+Best Validation Epoch: 4
+Completed Epochs: 10
+
+----------------------------------------------------------------------
+Fruit: Red Apple
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 53.3333%
+Test Loss: 0.966995
+Precision: 66.8687%
+Recall: 53.3333%
+F1 Score: 46.0327%
+Best Validation Accuracy: 54.1667%
+Best Validation Epoch: 3
+Completed Epochs: 10
+
+----------------------------------------------------------------------
+Fruit: Strawberry
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 85.0000%
+Test Loss: 0.898894
+Precision: 84.7285%
+Recall: 85.0000%
+F1 Score: 84.8280%
+Best Validation Accuracy: 91.6667%
+Best Validation Epoch: 3
+Completed Epochs: 11
+

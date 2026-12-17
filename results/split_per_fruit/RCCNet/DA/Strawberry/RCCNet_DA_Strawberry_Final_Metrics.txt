@@ -1,0 +1,32 @@
+RCCNet - Strawberry
+DATA AUGMENTATION EXPERIMENT
+============================================================
+
+Fruit: Strawberry
+Technology: RCCNet
+Mode: DA
+
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Total Images: 300
+
+Test Loss: 0.988899
+Test Accuracy: 68.3333%
+Precision: 76.8519%
+Recall: 68.3333%
+F1 Score: 67.2824%
+Confusion Matrix Accuracy: 68.3333%
+
+Best Training Accuracy: 94.9074%
+Best Validation Accuracy: 75.0000%
+Best Training Loss: 0.120428
+Best Validation Loss: 0.978059
+Best Validation Epoch: 1
+
+Augmentation:
+Horizontal Flip
+Random Rotation
+Random Zoom
+Random Translation
+Random Contrast

@@ -1,0 +1,12 @@
+ResNet50 - Red Apple
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.0000    0.0000    0.0000        20
+      Unripe     0.9524    1.0000    0.9756        20
+      Rotten     0.4872    0.9500    0.6441        20
+
+    accuracy                         0.6500        60
+   macro avg     0.4799    0.6500    0.5399        60
+weighted avg     0.4799    0.6500    0.5399        60

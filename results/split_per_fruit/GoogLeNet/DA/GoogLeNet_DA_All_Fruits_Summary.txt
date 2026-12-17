@@ -1,0 +1,81 @@
+GOOGLENET - DATA AUGMENTATION
+STANDARD VERSION
+==========================================================================================
+
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Input Size: 128x128
+Batch Size: 64
+Epochs: EXACTLY 30
+EarlyStopping: OFF
+Data Augmentation: TRUE
+
+----------------------------------------------------------------------
+Fruit: Banana
+Status: COMPLETED
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Test Accuracy: 94.5888%
+Test Loss: 0.104913
+Precision: 95.0356%
+Recall: 94.5888%
+F1 Score: 94.5169%
+Completed Epochs: 30
+Training Minutes: 159.46
+
+----------------------------------------------------------------------
+Fruit: Orange
+Status: COMPLETED
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Test Accuracy: 98.7952%
+Test Loss: 0.035404
+Precision: 98.7974%
+Recall: 98.7952%
+F1 Score: 98.7961%
+Completed Epochs: 30
+Training Minutes: 22.77
+
+----------------------------------------------------------------------
+Fruit: Green Apple
+Status: COMPLETED
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Test Accuracy: 49.2063%
+Test Loss: 1.275890
+Precision: 37.9630%
+Recall: 49.2063%
+F1 Score: 39.5091%
+Completed Epochs: 30
+Training Minutes: 2.08
+
+----------------------------------------------------------------------
+Fruit: Red Apple
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 46.6667%
+Test Loss: 1.130152
+Precision: 46.1538%
+Recall: 46.6667%
+F1 Score: 37.5661%
+Completed Epochs: 30
+Training Minutes: 1.95
+
+----------------------------------------------------------------------
+Fruit: Strawberry
+Status: COMPLETED
+Training Images: 216
+Validation Images: 24
+Test Images: 60
+Test Accuracy: 45.0000%
+Test Loss: 1.080336
+Precision: 31.4815%
+Recall: 45.0000%
+F1 Score: 36.6883%
+Completed Epochs: 30
+Training Minutes: 1.84
+

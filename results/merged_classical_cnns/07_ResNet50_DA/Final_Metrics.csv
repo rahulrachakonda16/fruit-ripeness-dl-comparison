@@ -1,0 +1,38 @@
+Metric,Value
+Experiment,05_ResNet50_DA
+Technology,ResNet50
+Dataset,Merged 15-Class Fruit Dataset
+Data Augmentation,ON
+EarlyStopping,ON
+Image Height,224
+Image Width,224
+Batch Size,32
+Configured Total Epochs,30
+Stage 1 Maximum Epochs,10
+Stage 2 Maximum Epochs,20
+Completed Epochs,30
+Training Images,28212
+Validation Images,3135
+Test Images,6835
+Total Images,38182
+Validation Loss,0.2177751511335373
+Validation Accuracy,0.9129186868667603
+Test Loss,0.6922042369842529
+Test Accuracy,0.7350402340892466
+Weighted Precision,0.8008868405106603
+Weighted Recall,0.7350402340892466
+Weighted F1,0.7177531080351315
+Macro Precision,0.6161666065385816
+Macro Recall,0.596934988164757
+Macro F1,0.5819636781801936
+Best Training Accuracy,0.9111371040344238
+Best Validation Accuracy,0.9129186868667603
+Best Training Loss,0.23529182374477386
+Best Validation Loss,0.21044392883777618
+Best Validation Epoch,26
+Confusion Matrix Accuracy,0.7350402340892466
+Stage 1 Duration Seconds,5079.41969920008
+Stage 2 Duration Seconds,15041.025368200033
+Total Training Duration Seconds,20120.445067400113
+Testing Duration Seconds,106.45510169991758
+Prediction Duration Seconds,107.15545419999398

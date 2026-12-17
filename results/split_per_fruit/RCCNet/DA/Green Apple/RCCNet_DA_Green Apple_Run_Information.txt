@@ -1,0 +1,15 @@
+Fruit: Green Apple
+Technology: RCCNet
+Mode: DA
+Data Augmentation: TRUE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Green Apple
+Detected layout: CLASS_ONLY
+
+Original Train Images: 250
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+Epochs Configured: 30
+Epochs Completed: 9
+Training Time Minutes: 0.08

@@ -1,0 +1,32 @@
+RCCNet - Banana
+DATA AUGMENTATION EXPERIMENT
+============================================================
+
+Fruit: Banana
+Technology: RCCNet
+Mode: DA
+
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+
+Test Loss: 0.117923
+Test Accuracy: 94.1455%
+Precision: 94.4106%
+Recall: 94.1455%
+F1 Score: 94.0965%
+Confusion Matrix Accuracy: 94.1455%
+
+Best Training Accuracy: 94.8571%
+Best Validation Accuracy: 93.8479%
+Best Training Loss: 0.099136
+Best Validation Loss: 0.115275
+Best Validation Epoch: 22
+
+Augmentation:
+Horizontal Flip
+Random Rotation
+Random Zoom
+Random Translation
+Random Contrast

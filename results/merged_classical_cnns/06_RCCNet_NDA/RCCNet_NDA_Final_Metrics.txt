@@ -1,0 +1,43 @@
+
+PHASE 3 - RCCNet NDA
+====================
+
+Technology: RCCNet
+Mode: Without Data Augmentation
+Classes: 15
+
+Dataset:
+C:\Users\E028.6\Downloads\Merged Fruit Dataset
+
+Train Images: 31347
+Test Images: 6835
+Total Images: 38182
+
+Train Split: 82.10%
+Test Split: 17.90%
+Validation: Not created
+
+Test Loss: 0.607436
+Test Accuracy: 76.8544%
+
+Weighted Precision: 84.6950%
+Weighted Recall: 76.8544%
+Weighted F1: 74.7835%
+
+Macro Precision: 77.7554%
+Macro Recall: 76.2203%
+Macro F1: 74.7159%
+
+Best Training Accuracy: 97.0906%
+Best Training Loss: 0.056217
+Best Training Accuracy Epoch: 30
+
+Configured Epochs: 30
+Completed Epochs: 30
+
+Training Duration: 1235.87 seconds
+Testing Duration: 2.53 seconds
+Prediction Duration: 2.43 seconds
+Overall Duration: 1243.85 seconds
+
+Data Augmentation: FALSE

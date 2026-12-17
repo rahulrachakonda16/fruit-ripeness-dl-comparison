@@ -1,0 +1,12 @@
+RCCNet - Strawberry
+WITH DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     1.0000    0.7500    0.8571        20
+      Unripe     0.5278    0.9500    0.6786        20
+      Rotten     0.7778    0.3500    0.4828        20
+
+    accuracy                         0.6833        60
+   macro avg     0.7685    0.6833    0.6728        60
+weighted avg     0.7685    0.6833    0.6728        60

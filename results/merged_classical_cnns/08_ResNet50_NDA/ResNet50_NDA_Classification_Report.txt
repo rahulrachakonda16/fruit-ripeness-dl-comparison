@@ -1,0 +1,24 @@
+PHASE 3 - RESNET50 NDA
+MERGED 15-CLASS FRUIT DATASET
+
+                    precision    recall  f1-score   support
+
+       Banana Ripe     0.9971    0.9774    0.9872      1416
+     Banana Unripe     0.9362    0.1834    0.3067      2001
+     Banana Rotten     0.5760    0.9882    0.7278      2289
+       Orange Ripe     0.9461    1.0000    0.9723       281
+     Orange Unripe     1.0000    0.7221    0.8386       331
+     Orange Rotten     0.9969    1.0000    0.9985       325
+  Green Apple Ripe     0.8000    1.0000    0.8889        32
+Green Apple Unripe     0.2500    0.9500    0.3958        20
+Green Apple Rotten     0.8333    0.7500    0.7895        20
+    Red Apple Ripe     0.9048    0.9500    0.9268        20
+  Red Apple Unripe     0.6667    0.9000    0.7660        20
+  Red Apple Rotten     0.9375    0.7500    0.8333        20
+   Strawberry Ripe     1.0000    1.0000    1.0000        20
+ Strawberry Unripe     0.6429    0.9000    0.7500        20
+ Strawberry Rotten     0.9000    0.9000    0.9000        20
+
+          accuracy                         0.7362      6835
+         macro avg     0.8258    0.8647    0.8054      6835
+      weighted avg     0.8300    0.7362    0.6889      6835

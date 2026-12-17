@@ -1,0 +1,22 @@
+Fruit: Banana
+Technology: VGG16
+Mode: NDA
+Dataset Root: C:\Users\E028.6\Downloads\Fruit
+Dataset Fruit Folder: C:\Users\E028.6\Downloads\Fruit\Banana
+Dataset Layout: CLASS_ONLY
+
+Input Size: 128x128
+Pretrained ImageNet: YES
+VGG16 Backbone: FROZEN
+Classifier Head: TRAINED
+Data Augmentation: FALSE
+EarlyStopping: OFF
+Batch Size: 64
+Configured Epochs: 30
+Completed Epochs: 30
+
+Dataset Counts:
+Training: 23547
+Validation: 2617
+Testing: 6542
+Total: 32706

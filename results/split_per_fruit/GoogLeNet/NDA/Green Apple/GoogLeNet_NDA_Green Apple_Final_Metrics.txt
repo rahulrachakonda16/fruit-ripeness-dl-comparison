@@ -1,0 +1,34 @@
+GoogLeNet - Green Apple
+WITHOUT DATA AUGMENTATION
+======================================================================
+
+Technology: GoogLeNet
+Mode: NDA
+Input Size: 128x128
+Batch Size: 64
+Data Augmentation: FALSE
+Configured Epochs: 30
+Completed Epochs: 30
+EarlyStopping: OFF
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+
+Validation Accuracy: 40.0000%
+Validation Loss: 1.254347
+
+Test Accuracy: 38.0952%
+Test Loss: 1.254551
+Precision: 54.7981%
+Recall: 38.0952%
+F1 Score: 32.0172%
+Confusion Matrix Accuracy: 38.0952%
+
+Best Training Accuracy: 99.1111%
+Best Validation Accuracy: 40.0000%
+Best Training Loss: 0.071581
+Best Validation Loss: 1.120834
+Best Validation Epoch: 10
+Training Time: 1.87 minutes

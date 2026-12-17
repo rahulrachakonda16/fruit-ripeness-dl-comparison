@@ -1,0 +1,35 @@
+AlexNet - Green Apple
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Green Apple
+Technology: AlexNet
+Mode: NDA
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Data Augmentation: FALSE
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+
+Validation Loss: 517.043579
+Validation Accuracy: 36.0000%
+
+Test Loss: 530.728394
+Test Accuracy: 36.5079%
+Precision: 13.3283%
+Recall: 36.5079%
+F1 Score: 19.5275%
+Confusion Matrix Accuracy: 36.5079%
+
+Best Training Accuracy: 80.8889%
+Best Validation Accuracy: 36.0000%
+Best Training Loss: 0.553856
+Best Validation Loss: 42.586727
+Best Validation Epoch: 1
+Completed Epochs: 7
+Training Time: 0.16 minutes

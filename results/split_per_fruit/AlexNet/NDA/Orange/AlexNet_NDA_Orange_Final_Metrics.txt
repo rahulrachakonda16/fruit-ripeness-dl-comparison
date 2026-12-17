@@ -1,0 +1,35 @@
+AlexNet - Orange
+WITHOUT DATA AUGMENTATION
+============================================================
+
+Fruit: Orange
+Technology: AlexNet
+Mode: NDA
+Image Size: 128x128
+Batch Size: 32
+Maximum Epochs: 30
+EarlyStopping: ON
+Data Augmentation: FALSE
+
+Training Images: 3285
+Validation Images: 366
+Test Images: 913
+Total Images: 4564
+
+Validation Loss: 0.052037
+Validation Accuracy: 98.9071%
+
+Test Loss: 0.057884
+Test Accuracy: 98.0285%
+Precision: 98.0887%
+Recall: 98.0285%
+F1 Score: 98.0322%
+Confusion Matrix Accuracy: 98.0285%
+
+Best Training Accuracy: 99.4216%
+Best Validation Accuracy: 98.9071%
+Best Training Loss: 0.019702
+Best Validation Loss: 0.048570
+Best Validation Epoch: 25
+Completed Epochs: 30
+Training Time: 8.76 minutes

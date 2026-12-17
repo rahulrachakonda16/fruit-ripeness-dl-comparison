@@ -1,0 +1,32 @@
+RCCNet - Green Apple
+DATA AUGMENTATION EXPERIMENT
+============================================================
+
+Fruit: Green Apple
+Technology: RCCNet
+Mode: DA
+
+Training Images: 225
+Validation Images: 25
+Test Images: 63
+Total Images: 313
+
+Test Loss: 1.402772
+Test Accuracy: 36.5079%
+Precision: 13.5433%
+Recall: 36.5079%
+F1 Score: 19.7572%
+Confusion Matrix Accuracy: 36.5079%
+
+Best Training Accuracy: 94.6667%
+Best Validation Accuracy: 44.0000%
+Best Training Loss: 0.204673
+Best Validation Loss: 1.089944
+Best Validation Epoch: 8
+
+Augmentation:
+Horizontal Flip
+Random Rotation
+Random Zoom
+Random Translation
+Random Contrast

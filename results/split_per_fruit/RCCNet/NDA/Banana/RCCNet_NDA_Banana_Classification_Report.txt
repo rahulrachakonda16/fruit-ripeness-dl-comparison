@@ -1,0 +1,12 @@
+RCCNet - Banana
+WITHOUT DATA AUGMENTATION
+
+              precision    recall  f1-score   support
+
+        Ripe     0.9809    0.9767    0.9788      1417
+      Unripe     0.8979    0.9869    0.9403      2835
+      Rotten     0.9658    0.8498    0.9041      2290
+
+    accuracy                         0.9367      6542
+   macro avg     0.9482    0.9378    0.9411      6542
+weighted avg     0.9396    0.9367    0.9360      6542

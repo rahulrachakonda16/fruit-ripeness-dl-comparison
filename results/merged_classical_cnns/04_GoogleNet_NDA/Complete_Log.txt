@@ -1,0 +1,128 @@
+==========================================================================================
+PHASE 3 - EXPERIMENT 4
+GOOGLENET + NO DATA AUGMENTATION
+MERGED 15-CLASS FRUIT DATASET
+==========================================================================================
+Start Time        : 2026-08-31 00:43:23
+Dataset Root      : C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Training Folder   : C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+Testing Folder    : C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+Results Folder    : C:\Users\E028.6\Downloads\Phase-3\Results\04_GoogleNet_NDA
+Number of Classes : 15
+Image Size        : 128 x 128
+Batch Size        : 64
+Epochs            : 30
+Data Augmentation : OFF
+EarlyStopping     : OFF
+
+==========================================================================================
+GPU CHECK
+==========================================================================================
+TensorFlow Version : 2.21.0
+WARNING: GPU not detected.
+Training will use CPU.
+
+==========================================================================================
+DATASET DISTRIBUTION
+==========================================================================================
+Banana Ripe              Train:   5667 | Test:   1416 | Total:   7083
+Banana Unripe            Train:  12172 | Test:   2001 | Total:  14173
+Banana Rotten            Train:   9160 | Test:   2289 | Total:  11449
+Orange Ripe              Train:   1207 | Test:    281 | Total:   1488
+Orange Unripe            Train:   1054 | Test:    331 | Total:   1385
+Orange Rotten            Train:   1366 | Test:    325 | Total:   1691
+Green Apple Ripe         Train:     81 | Test:     32 | Total:    113
+Green Apple Unripe       Train:     80 | Test:     20 | Total:    100
+Green Apple Rotten       Train:     80 | Test:     20 | Total:    100
+Red Apple Ripe           Train:     80 | Test:     20 | Total:    100
+Red Apple Unripe         Train:     80 | Test:     20 | Total:    100
+Red Apple Rotten         Train:     80 | Test:     20 | Total:    100
+Strawberry Ripe          Train:     80 | Test:     20 | Total:    100
+Strawberry Unripe        Train:     80 | Test:     20 | Total:    100
+Strawberry Rotten        Train:     80 | Test:     20 | Total:    100
+------------------------------------------------------------------------------------------
+TOTAL                    Train:  31347 | Test:   6835 | Total:  38182
+
+==========================================================================================
+COLLECTING IMAGE PATHS
+==========================================================================================
+
+==========================================================================================
+MODEL DATA SPLIT
+==========================================================================================
+Original Training Images : 31347
+Training Images Used     : 28212
+Validation Images        : 3135
+Testing Images           : 6835
+Total Images             : 38182
+
+==========================================================================================
+BUILDING GOOGLENET
+==========================================================================================
+
+==========================================================================================
+TRAINING STARTED
+==========================================================================================
+Model              : GoogLeNet
+Dataset            : Merged 15 Classes
+Data Augmentation  : OFF
+Epochs             : 30
+Batch Size         : 64
+Validation Split   : 10%
+EarlyStopping      : OFF
+==========================================================================================
+
+==========================================================================================
+LOADING BEST MODEL
+==========================================================================================
+Best model loaded successfully.
+
+==========================================================================================
+FINAL TEST EVALUATION
+==========================================================================================
+
+Generating predictions...
+
+==========================================================================================
+FINAL RESULTS
+==========================================================================================
+Test Accuracy       : 76.44%
+Weighted Precision  : 84.83%
+Weighted Recall     : 76.44%
+Weighted F1         : 73.48%
+Macro Precision     : 80.38%
+Macro Recall        : 82.54%
+Macro F1            : 78.83%
+
+Training Duration   : 5379.24 seconds
+Testing Duration    : 11.80 seconds
+Prediction Duration : 10.56 seconds
+Epochs Completed    : 30
+
+==========================================================================================
+RESULT FILES
+==========================================================================================
+✓ Accuracy.png
+✓ Class_Mapping.csv
+✓ Classification_Report.csv
+✓ Classification_Report.txt
+✓ Complete_Log.txt
+✓ Complete_Training_History.csv
+✓ Confusion_Matrix.csv
+✓ Confusion_Matrix.png
+✓ Dataset_Distribution.csv
+✓ Final_Metrics.csv
+✓ GoogLeNet_NDA_Best.keras
+✓ GoogLeNet_NDA_Final.keras
+✓ GoogLeNet_NDA_History.csv
+✓ Loss.png
+✓ Model_Summary.txt
+✓ Run_Information.txt
+✓ Train_Test_Validation_Split.csv
+
+Results Folder:
+C:\Users\E028.6\Downloads\Phase-3\Results\04_GoogleNet_NDA
+
+==========================================================================================
+EXPERIMENT 4 COMPLETED
+==========================================================================================

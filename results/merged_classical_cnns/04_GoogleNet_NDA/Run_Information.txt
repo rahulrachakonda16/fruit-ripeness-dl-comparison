@@ -1,0 +1,35 @@
+==========================================================================================
+PHASE 3 - EXPERIMENT 4
+GOOGLENET + NO DATA AUGMENTATION
+MERGED 15-CLASS FRUIT DATASET
+==========================================================================================
+
+Dataset Root: C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Results Root: C:\Users\E028.6\Downloads\Phase-3\Results\04_GoogleNet_NDA
+Data Augmentation: OFF
+Input Size: 128x128
+Batch Size: 64
+Configured Epochs: 30
+Completed Epochs: 30
+EarlyStopping: OFF
+Learning Rate: 0.001
+
+Original Train Images: 31347
+Training Images: 28212
+Validation Images: 3135
+Test Images: 6835
+Total Images: 38182
+
+Test Accuracy: 76.4448%
+Test Loss: 0.470639
+Weighted Precision: 84.8346%
+Weighted Recall: 76.4448%
+Weighted F1: 73.4825%
+Macro Precision: 80.3780%
+Macro Recall: 82.5353%
+Macro F1: 78.8292%
+
+Training Duration: 5379.24 seconds
+Testing Duration: 11.80 seconds
+Prediction Duration: 10.56 seconds
+Total Duration: 1:30:07.721510

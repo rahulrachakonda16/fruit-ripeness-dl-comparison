@@ -1,0 +1,56 @@
+===============================================================================================
+PHASE 3 - EXPERIMENT 5
+RESNET50 + DATA AUGMENTATION
+MERGED 15-CLASS FRUIT DATASET
+===============================================================================================
+
+Start Time: 2026-08-31 02:17:20.694283
+End Time: 2026-08-31 07:57:11.274867
+Dataset Root: C:\Users\E028.6\Downloads\Merged Fruit Dataset
+Train Root: C:\Users\E028.6\Downloads\Merged Fruit Dataset\Train set
+Test Root: C:\Users\E028.6\Downloads\Merged Fruit Dataset\Test set
+Results Root: C:\Users\E028.6\Downloads\Phase-3\Results\05_ResNet50_DA
+
+Number of Classes: 15
+Image Size: 224x224
+Batch Size: 32
+Data Augmentation: ON
+EarlyStopping: ON
+Stage 1 Maximum Epochs: 10
+Stage 2 Maximum Epochs: 20
+Maximum Total Epochs: 30
+Completed Epochs: 30
+
+Training Images: 28212
+Validation Images: 3135
+Testing Images: 6835
+Total Images: 38182
+
+Validation Accuracy: 91.2919%
+Test Accuracy: 73.5040%
+Weighted Precision: 80.0887%
+Weighted Recall: 73.5040%
+Weighted F1: 71.7753%
+Macro Precision: 61.6167%
+Macro Recall: 59.6935%
+Macro F1: 58.1964%
+
+Best Training Accuracy: 91.1137%
+Best Validation Accuracy: 91.2919%
+Best Training Loss: 0.235292
+Best Validation Loss: 0.210444
+Best Validation Epoch: 26
+
+Stage 1 Duration: 5079.42 seconds
+Stage 2 Duration: 15041.03 seconds
+Training Duration: 20120.45 seconds
+Testing Duration: 106.46 seconds
+Prediction Duration: 107.16 seconds
+Total Run Duration: 5:39:50.580584
+
+DATA AUGMENTATION SETTINGS
+Random Horizontal Flip
+Random Rotation = 0.08
+Random Zoom = 0.10
+Random Translation = 0.05
+Random Contrast = 0.10

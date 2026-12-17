@@ -1,0 +1,15 @@
+Fruit: Banana
+Technology: RCCNet
+Mode: DA
+Data Augmentation: TRUE
+Dataset: C:\Users\E028.6\Downloads\Fruit\Banana
+Detected layout: CLASS_ONLY
+
+Original Train Images: 26164
+Training Images: 23547
+Validation Images: 2617
+Test Images: 6542
+Total Images: 32706
+Epochs Configured: 30
+Epochs Completed: 30
+Training Time Minutes: 15.23
